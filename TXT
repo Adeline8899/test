@@ -1,0 +1,22 @@
+ <div class="swiper-slide">
+                                    <video loop muted playsinline>
+                                        <source src="videos/WhatsApp Video 2025-12-02 at 21.56.29 (1).mp4" type="video/mp4">
+                                    </video>
+                                    
+                                </div>
+                                <div class="swiper-slide">
+                                    <video loop muted playsinline>
+                                        <source src="videos/WhatsApp Video 2025-12-02 at 21.56.29.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <video loop muted playsinline>
+                                        <source src="videos/WhatsApp Video 2025-12-02 at 21.56.31.mp4" type="video/mp4">
+                                    </video>
+                                </div>
+                                <div class="swiper-slide">
+                                    <video loop muted playsinline>
+                                        <source src="videos/WhatsApp Video 2025-12-02 at 22.56.30 (video-converter.com).mp4" type="video/mp4">
+                                    </video>
+                                    </div>
